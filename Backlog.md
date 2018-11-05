@@ -1,8 +1,8 @@
 User Stories
 
-|ID             | Description   | status  |
+|ID             | Description   | complete  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| LoadModel     | A user can load a model in order to choose something they find interesting.  | no |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
